@@ -1,6 +1,6 @@
 # LangChain Course
 
-Welcome to the LangChain course by Aurelio AI!
+This is a copy of the LangChain course by Aurelio AI where I implemented with GoogleAI LLM models!
 
 ## Getting Started
 
